@@ -1,0 +1,410 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* width: 75%; */
+}
+
+/* body{
+    width: 75%;
+    height: auto;
+} */
+
+.container{
+    width: 1000px;
+    height: auto;
+    /* border: 2px solid black; */
+    margin: 0 auto;
+
+}
+
+.header{
+    width: 100%;
+    height: 200px;
+    /* text-align: center;
+    justify-content: center; */
+    margin: 0 auto;
+    /* border: 2px solid black; */
+    display: flex;
+    background-color: brown;
+    
+}
+
+
+
+.logo{
+    width: 200px;
+    height: 200px;
+    /* border: 2px solid black; */
+    /* margin-left: 200px; */
+}
+
+
+img{
+   width: 200px;
+   height: 200px;
+}
+
+h1{
+    font-size: 30px;
+}
+
+.heading{
+   text-align: center;
+   justify-content: center;
+   /* border: 2px solid yellow; */
+   height: 100%;
+   width: 100%;
+   
+   
+}
+
+.heading1{
+    color: white;
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+.heading2{
+    color: white;
+    font-size: 20px;
+    /* margin-top: 30px; */
+}
+
+
+
+
+
+table{
+    /* color: white; */
+    background-color: #fff;
+    border-collapse: collapse;
+}
+
+td{
+   background-color: black;
+   border-right: 1px solid white;
+   /* border: 2px solid black; */
+   box-sizing: border-box;
+   width: 130px ;
+   height: 50px;
+   text-align: center;
+   color: white; 
+}
+
+ table a{
+    color: white;
+    text-decoration: none;
+    /* font-size: 20px; */
+    font: bold;
+}
+
+.para1{
+    height: 60px;
+    /* border: 2px solid yellow; */
+    text-align: center;
+    margin-top: 30px;
+    font-size:21px;
+    color: black;
+    font: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.para2{
+    text-align: center;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.links{
+    font-size: 17px;
+    margin-top: 30px;
+    text-align: center;
+    font: bolder;
+    font-weight: 800;
+    
+}
+
+.links a{
+    color: blue;
+    font: bolder;
+}
+
+.tools{
+    height: 43px;
+    width: 350px;
+    font-size: 25px;
+    background-color: rgb(82, 20, 140);
+    text-align: center;
+    margin-top: 80px;
+    margin-left: 300px;
+    
+}
+
+
+
+.tools a{
+    color: white;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.table1{
+    width: 100%;
+    height: 130px;
+    margin-top: 25px;
+    border: 2px solid yellow;
+}
+
+.table1 td{
+    /* background-color: pink; */
+    border: 5px solid white;
+    font-size: 22px;
+}
+
+.green{
+    background-color: rgb(59, 230, 59);
+}
+
+.blue{
+    background-color: blue;
+}
+
+.orange{
+    background-color: orange;
+}
+
+.brown{
+    background-color: brown;
+}
+
+.red{
+  background-color: red;
+}
+
+.lightgreen{
+  background-color: green;
+}
+
+.pink{
+  background-color: rgb(186, 23, 115);
+}
+
+.skyblue{
+    background-color: rgb(41, 170, 221);
+}
+
+.boxes{
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+    margin-top: 60px;
+}
+
+.box{
+
+    height: 1750px;
+    width: 31%;
+    
+    border: 2px solid rgba(152, 3, 3, 0.767);
+
+}
+
+.result{
+    width: 100%;
+    height: 35px;
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    background-color:rgba(152, 3, 3, 0.767); 
+}
+
+.resultbox{
+    width: 90%;
+    height: 97%;
+    float: right;
+}
+
+.resultbox li{
+    color: rgb(4, 4, 131);
+    font-size: 19px;
+    line-height-step: 20px;   
+}
+
+.admitcardbox{
+    width: 90%;
+    height: 97%;
+    float: right;
+}
+
+.admitcardbox li{
+    color: rgb(4, 4, 131);
+    font-size: 19px;
+    line-height-step: 20px;   
+}
+
+.latestjobbox{
+    width: 90%;
+    height: 97%;
+    float: right;
+}
+
+.latestjobbox li{
+    color: rgb(4, 4, 131);
+    font-size: 19px;
+    line-height-step: 20px;   
+}
+
+.contentbox{
+    border: 2px solid rgba(152, 3, 3, 0.767);
+    margin-top: 30px;
+}
+
+h2{
+    background-color:rgba(152, 3, 3, 0.767) ;
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+.contentbox p{
+    text-align: center;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.box2{
+
+    width: 100%;
+    height: 800px;
+    display: grid;
+    margin-top: 30px;
+    /* grid-template-columns: auto,auto,auto; */
+    /* border: 2px solid black; */
+    grid-template-columns:   1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr  ;
+
+    gap: 20px;
+    row-gap: 20px;
+}
+
+.smallbox{
+    height: 350px;
+    width: 300px;
+    /* gap: 2%; */
+    row-gap: 20px;
+    border: 2px solid rgba(152, 3, 3, 0.767) ;
+    /* grid-template-columns:  150px  1fr 1fr 150px;
+    grid-template-rows: 60px 1fr 30px ; */
+}
+
+.bigbox{
+    border: 2px solid rgba(152, 3, 3, 0.767) ;;
+    grid-column: 3;
+    grid-row: 1 / span 2;
+}
+
+
+.head{
+    width: 100%;
+    height: 35px;
+    text-align: center;
+    background-color:rgba(152, 3, 3, 0.767) ;
+    color: white;
+    font-size: 28px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+
+.smallbox1 {
+    width: 90%;
+    height: 90%;
+    /* text-align: center; */
+    float: right;
+    /* border: 2px solid yellow; */
+
+}
+
+.smallbox1 li{
+    color:rgb(4, 4, 131);
+    font-size: 19px;
+}
+
+.special{
+    text-align: left;
+    color: black;
+    margin-left: 10px;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.contentbox li{
+    margin-left: 50px;
+    font-size: 20px;
+}
+
+.footerbox{
+    width: 100%;
+    height: 400px;
+    margin-top: 30px;
+    display: flex;
+    gap: 70px;
+    
+}
+
+.footerheading{
+    font-size: 23px;
+    font-weight: bolder;
+}
+
+.footercontentone{
+    width: 200px;
+    height: 90%;
+    margin-top: 30px;
+    margin-left: 20px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.footercontenttwo{
+    width: 150px;
+    height: 90%;
+    font-size: 16px;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+.footercontentthree{
+    
+    width: 400px;
+    height: 90%;
+    font-size: 16px;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+.footerinner{
+    display: flex;
+    gap: 20%;
+    text-decoration: none;
+    
+}
+
+.marq { 
+    padding-top: 30px; 
+    padding-bottom: 30px; 
+} 
+
+
+
+
+
+
+
+
+
